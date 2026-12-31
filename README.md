@@ -61,4 +61,8 @@ Le projet contient plusieurs modules Python :
 
 ## Auteur
 
+<<<<<<< HEAD
 Projet réalisé par un étudiant en informatique.
+=======
+Projet réalisé par une étudiante en informatique.
+>>>>>>> ajout-rapport
