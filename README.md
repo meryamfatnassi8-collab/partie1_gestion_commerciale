@@ -1,5 +1,6 @@
 # Boîte à outils de gestion commerciale
 
+
 ## Présentation
 Petit projet Python réalisé dans le cadre du module **Outils collaboratifs – Git / GitHub**.
 Il regroupe quatre calculs simples utiles en gestion commerciale.
@@ -44,3 +45,16 @@ partie1_gestion_commerciale/
 
 ## Auteur
 À compléter : nom et prénom.
+
+## Informations supplémentaires
+
+Ce projet a été développé avec Python.
+Il permet de réaliser quatre calculs commerciaux.
+
+## Organisation du projet
+
+Le projet contient plusieurs modules Python :
+- marge.py
+- tva.py
+- interets.py
+- ventes.py
