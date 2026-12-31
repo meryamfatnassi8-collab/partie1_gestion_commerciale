@@ -61,4 +61,4 @@ Le projet contient plusieurs modules Python :
 
 ## Auteur
 
-Projet réalisé dans le cadre d'un exercice pratique sur Git et GitHub.
+Projet réalisé par une étudiante en informatique.
