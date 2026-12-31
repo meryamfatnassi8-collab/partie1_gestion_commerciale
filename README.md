@@ -58,3 +58,7 @@ Le projet contient plusieurs modules Python :
 - tva.py
 - interets.py
 - ventes.py
+
+## Auteur
+
+Projet réalisé par un étudiant en informatique.
